@@ -1,0 +1,13 @@
+{
+  "test_accuracy": 0.9694,
+  "final_val_accuracy": 0.9583,
+  "train_size": 1221,
+  "val_size": 216,
+  "test_size": 360,
+  "architecture": [
+    64,
+    128,
+    64,
+    10
+  ]
+}
